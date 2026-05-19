@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAT Elite Services - Complete Price List</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f7fc;
+            color: #333;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .logo h1 {
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+
+        .logo p {
+            font-size: 11px;
+            color: #ffd700;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .nav-links a:hover {
+            color: #ffd700;
+        }
+
+        .admin-btn {
+            background: #ff4757;
+            padding: 8px 20px;
+            border-radius: 25px;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .admin-btn:hover {
+            background: #ff6b81;
+        }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 50px 5%;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+
+        .delivery-badge {
+            background: #ffd700;
+            color: #333;
+            padding: 10px 25px;
+            border-radius: 40px;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        /* Categories Section */
+        .categories-section {
+            padding: 50px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #1a1a2e;
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+        }
+
+        .category-icon {
+            font-size: 48px;
+            color: #ff4757;
+            margin-bottom: 15px;
+        }
+
+        .category-card:hover .category-icon {
+            color: #ffd700;
+        }
+
+        .category-card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .category-count {
+            font-size: 12px;
+            color: #888;
+        }
+
+        .category-card:hover .category-count {
+            color: #ccc;
+        }
+
+        /* Services Section */
+        .services-section {
+            padding: 50px 5%;
+            display: none;
+        }
+
+        .back-btn {
+            background: #1a1a2e;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            cursor: pointer;
+            margin-bottom: 25px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: #ff4757;
+        }
+
+        .category-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .category-header h2 {
+            font-size: 26px;
+            color: #1a1a2e;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            border: 1px solid #eee;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        .service-info {
+            padding: 20px;
+        }
+
+        .service-name {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #1a1a2e;
+        }
+
+        .service-price {
+            font-size: 22px;
+            font-weight: 700;
+            color: #2ed573;
+            margin: 12px 0;
+        }
+
+        .service-desc {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .view-price-btn {
+            background: #1a1a2e;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .view-price-btn:hover {
+            background: #2ed573;
+        }
+
+        .admin-controls {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            padding-top: 12px;
+            border-top: 1px solid #eee;
+        }
+
+        .admin-controls button {
+            flex: 1;
+            padding: 6px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .edit-price-btn { background: #3498db; color: white; }
+        .delete-service-btn { background: #e74c3c; color: white; }
+
+        /* Price Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background: white;
+            width: 90%;
+            max-width: 500px;
+            border-radius: 20px;
+            padding: 30px;
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 20px;
+            color: #1a1a2e;
+        }
+
+        .modal-content input, .modal-content textarea, .modal-content select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-family: inherit;
+        }
+
+        .modal-content button {
+            padding: 12px 24px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .save-btn { background: #2ed573; color: white; margin-right: 10px; }
+        .close-btn { background: #e74c3c; color: white; }
+
+        .price-display {
+            font-size: 28px;
+            font-weight: 700;
+            color: #2ed573;
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background: #f0f8ff;
+            border-radius: 12px;
+        }
+
+        .contact-order {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .whatsapp-order {
+            background: #25D366;
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+            margin-top: 12px;
+            font-weight: 600;
+        }
+
+        /* Add Service Button */
+        .add-service-fab {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #2ed573;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            z-index: 100;
+            transition: 0.3s;
+        }
+
+        .add-service-fab:hover {
+            transform: scale(1.1);
+            background: #27ae60;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 35px;
+            margin-top: 40px;
+        }
+
+        .contact-row {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+
+        .contact-row a {
+            color: #ffd700;
+            text-decoration: none;
+        }
+
+        .admin-badge {
+            background: #ff4757;
+            border-radius: 20px;
+            padding: 4px 12px;
+            font-size: 11px;
+            position: fixed;
+            top: 12px;
+            right: 12px;
+            z-index: 1001;
+            display: none;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 28px; }
+            .categories-grid, .services-grid { grid-template-columns: 1fr; }
+            .header { flex-direction: column; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">
+        <h1>AAT ELITE SERVICES</h1>
+        <p>Every kind of matters, under one roof.</p>
+    </div>
+    <div class="nav-links">
+        <a onclick="showCategories()">Home</a>
+        <a onclick="scrollToContact()">Contact</a>
+        <button class="admin-btn" onclick="showLoginModal()"><i class="fas fa-user-shield"></i> Admin</button>
+    </div>
+</div>
+
+<div class="admin-badge" id="adminBadge">
+    <i class="fas fa-crown"></i> Admin Mode
+</div>
+
+<section class="hero">
+    <h1>AAT ELITE SERVICES</h1>
+    <p>Every kind of matters, under one roof. Your one-stop service destination.</p>
+    <div class="delivery-badge">
+        <i class="fas fa-truck"></i> Home Delivery in Taxila & Wah
+    </div>
+</section>
+
+<!-- Categories Section -->
+<section class="categories-section" id="categoriesSection">
+    <h2 class="section-title">Our Service Categories</h2>
+    <div class="categories-grid" id="categoriesGrid"></div>
+</section>
+
+<!-- Services Section -->
+<section class="services-section" id="servicesSection">
+    <div class="category-header">
+        <button class="back-btn" onclick="showCategories()"><i class="fas fa-arrow-left"></i> Back to Categories</button>
+        <h2 id="categoryTitle">Services</h2>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+</section>
+
+<!-- Price Detail Modal -->
+<div id="priceModal" class="modal">
+    <div class="modal-content">
+        <h2 id="priceServiceName">Service Details</h2>
+        <div id="priceDisplay" class="price-display"></div>
+        <p id="priceDescription" style="line-height: 1.6; color: #555;"></p>
+        <div class="contact-order">
+            <i class="fas fa-phone"></i> For inquiries & orders:<br>
+            <a href="tel:+923155193524" style="color: #ff4757;">+92 315 5193524</a> | <a href="tel:+923487277260" style="color: #ff4757;">+92 348 7277260</a><br>
+            <a href="https://wa.me/923155193524" class="whatsapp-order"><i class="fab fa-whatsapp"></i> Order on WhatsApp</a>
+        </div>
+        <button class="close-btn" onclick="closePriceModal()" style="margin-top: 20px; width: 100%;">Close</button>
+    </div>
+</div>
+
+<!-- Edit Price Modal (Admin Only) -->
+<div id="editPriceModal" class="modal">
+    <div class="modal-content">
+        <h2 id="editPriceTitle">Edit Price</h2>
+        <input type="text" id="editPriceValue" placeholder="Price (e.g., Rs. 50/sq ft)">
+        <textarea id="editDescription" rows="3" placeholder="Description"></textarea>
+        <button class="save-btn" onclick="savePriceEdit()">Save Changes</button>
+        <button class="close-btn" onclick="closeEditPriceModal()">Cancel</button>
+    </div>
+</div>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <h2><i class="fas fa-lock"></i> Admin Login</h2>
+        <input type="text" id="loginUsername" placeholder="Username">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button class="save-btn" onclick="adminLogin()">Login</button>
+        <button class="close-btn" onclick="closeLoginModal()">Close</button>
+    </div>
+</div>
+
+<!-- Add New Service Modal -->
+<div id="addServiceModal" class="modal">
+    <div class="modal-content">
+        <h2 id="addServiceTitle">Add New Service</h2>
+        <input type="text" id="newServiceName" placeholder="Service Name">
+        <input type="text" id="newServicePrice" placeholder="Price (e.g., Rs. 500)">
+        <textarea id="newServiceDesc" rows="3" placeholder="Description"></textarea>
+        <button class="save-btn" onclick="addNewService()">Add Service</button>
+        <button class="close-btn" onclick="closeAddServiceModal()">Cancel</button>
+    </div>
+</div>
+
+<!-- Add New Category Modal -->
+<div id="addCategoryModal" class="modal">
+    <div class="modal-content">
+        <h2>Add New Category</h2>
+        <input type="text" id="newCategoryName" placeholder="Category Name">
+        <input type="text" id="newCategoryIcon" placeholder="Icon (e.g., fa-print)" value="fa-tag">
+        <button class="save-btn" onclick="addNewCategory()">Add Category</button>
+        <button class="close-btn" onclick="closeAddCategoryModal()">Cancel</button>
+    </div>
+</div>
+
+<footer class="footer" id="contact">
+    <h3>Contact Us</h3>
+    <div class="contact-row">
+        <a href="tel:+923155193524"><i class="fas fa-phone"></i> +92 315 5193524</a>
+        <a href="tel:+923487277260"><i class="fas fa-phone-alt"></i> +92 348 7277260</a>
+        <a href="mailto:aateliteservices@gmail.com"><i class="fas fa-envelope"></i> aateliteservices@gmail.com</a>
+    </div>
+    <p>Quality | Trust | Convenience</p>
+    <p>&copy; 2026 AAT Elite Services. All rights reserved.</p>
+</footer>
+
+<div class="add-service-fab" id="addFab" style="display: none;" onclick="showAddOptions()">
+    <i class="fas fa-plus"></i>
+</div>
+
+<script>
+    // Complete Categories with all services and prices
+    let categories = [
+        {
+            id: 1, name: "🖨️ Print & Branding", icon: "fa-print",
+            services: [
+                { id: 101, name: "Panaflex China", price: "Rs. 50 per sq ft", desc: "Standard quality China panaflex printing for banners and outdoor displays." },
+                { id: 102, name: "Panaflex Star", price: "Rs. 70 per sq ft", desc: "Premium Star quality panaflex with better durability and color vibrancy." },
+                { id: 103, name: "Panaflex Backlight", price: "Rs. 120 per sq ft", desc: "Backlight compatible panaflex perfect for light box displays." },
+                { id: 104, name: "Backlight Board", price: "Rs. 850 per sq ft", desc: "Premium backlight board for high-end illuminated signage." },
+                { id: 105, name: "One Vision", price: "Rs. 110 per sq ft", desc: "One Vision panaflex for day & night visibility. Clear from both sides." },
+                { id: 106, name: "Vinyl", price: "Rs. 110 per sq ft", desc: "High quality vinyl printing for stickers, decals, and vehicle wraps." },
+                { id: 107, name: "Visiting Card (Single Side)", price: "Rs. 2,200 (1000 pcs)", desc: "Professional single-sided visiting cards. Premium quality paper." },
+                { id: 108, name: "Visiting Card (Double Side)", price: "Rs. 2,800 (1000 pcs)", desc: "Professional double-sided visiting cards. Both sides fully printed." },
+                { id: 109, name: "Brochure A4 Single Side", price: "Rs. 9,000", desc: "A4 size brochure, single side printing." },
+                { id: 110, name: "Brochure A4 Double Side", price: "Rs. 12,000", desc: "A4 size brochure, double side printing." },
+                { id: 111, name: "PVC Card", price: "Rs. 300 each", desc: "High quality PVC cards for ID cards and membership." },
+                { id: 112, name: "Custom Keychain", price: "Rs. 55/piece (min 500)", desc: "Personalized custom keychains for brand promotion." },
+                { id: 113, name: "Sticker Printing", price: "Price on request", desc: "Custom sticker printing for any size and quantity." },
+                { id: 114, name: "Bill Books", price: "Price on request", desc: "Custom bill books and invoice pads." },
+                { id: 115, name: "Custom Mobile Cover", price: "Price on request", desc: "Custom printed mobile phone covers." }
+            ]
+        },
+        {
+            id: 2, name: "💻 Hardware & Mobile", icon: "fa-laptop",
+            services: [
+                { id: 201, name: "Laptops (New/Used)", price: "Call for price", desc: "New and used laptops available at best prices." },
+                { id: 202, name: "Mobiles (New/Used)", price: "Call for price", desc: "New and used mobile phones." },
+                { id: 203, name: "Tablets", price: "Call for price", desc: "Various tablet models available." },
+                { id: 204, name: "Gaming Accessories", price: "Call for price", desc: "VR headsets, gaming controllers, and accessories." },
+                { id: 205, name: "Customized Computers", price: "Call for price", desc: "Custom built computers as per your requirements." },
+                { id: 206, name: "Android TV & Gadgets", price: "Call for price", desc: "Android TV boxes and smart gadgets." },
+                { id: 207, name: "AC & Perfumes", price: "Call for price", desc: "Air conditioners and premium perfumes available." },
+                { id: 208, name: "Printers (Used/New)", price: "Call for price", desc: "New and used printers available." }
+            ]
+        },
+        {
+            id: 3, name: "🌐 Web & Business", icon: "fa-globe",
+            services: [
+                { id: 301, name: "Professional Websites", price: "Depends on requirements", desc: "Custom professional websites with responsive design." },
+                { id: 302, name: "Expense Tracking", price: "On request", desc: "Expense tracking software and setup." },
+                { id: 303, name: "MS Office Suite Services", price: "On request", desc: "Expert Microsoft Office services." },
+                { id: 304, name: "Document Formatting", price: "On request", desc: "Professional document and data formatting." }
+            ]
+        },
+        {
+            id: 4, name: "🛠️ Tech Support & IT", icon: "fa-microchip",
+            services: [
+                { id: 401, name: "Data Recovery", price: "Depends on work", desc: "Professional data recovery services." },
+                { id: 402, name: "Windows Installation", price: "Rs. 400", desc: "Windows OS installation with drivers and basic software." },
+                { id: 403, name: "Mac Installation", price: "Rs. 850", desc: "Mac OS installation and configuration." },
+                { id: 404, name: "Linux Installation", price: "Rs. 1,200", desc: "Linux distribution installation and setup." },
+                { id: 405, name: "Android Software", price: "Rs. 2,500", desc: "Android software and firmware installation." },
+                { id: 406, name: "Photoshop/Illustrator", price: "Rs. 550", desc: "Adobe Photoshop and Illustrator installation." },
+                { id: 407, name: "Virus Removal", price: "Depends on work", desc: "Professional virus and malware removal." },
+                { id: 408, name: "University Projects", price: "Depends on work", desc: "University electronic projects and accessories." },
+                { id: 409, name: "Desktop CPU Scrap", price: "Rs. 2,500", desc: "We buy old desktop CPUs with all components." },
+                { id: 410, name: "Tower CPU Scrap", price: "Rs. 3,500", desc: "We buy old tower CPUs with all components." },
+                { id: 411, name: "HD Video Download", price: "Rs. 30 each (min 20)", desc: "High definition video downloads." },
+                { id: 412, name: "HD Audio Download", price: "Rs. 15 each (min 20)", desc: "High definition audio downloads." },
+                { id: 413, name: "Games on Demand", price: "On request", desc: "Popular PC game installation." },
+                { id: 414, name: "Emulators Installation", price: "Rs. 500", desc: "Emulator installation (Bluestacks, etc.)" }
+            ]
+        },
+        {
+            id: 5, name: "🎨 Creative & Design", icon: "fa-palette",
+            services: [
+                { id: 501, name: "3D Logo (Without Light)", price: "Rs. 10,000", desc: "Professional 3D logo design without lighting." },
+                { id: 502, name: "3D Logo (With Light)", price: "Rs. 12,000", desc: "Professional 3D logo design with LED lighting." },
+                { id: 503, name: "3D Building Design", price: "Depends on complexity", desc: "3D architectural building designs and visualization." },
+                { id: 504, name: "3D Animation", price: "Depends on product", desc: "3D animation services for products and characters." },
+                { id: 505, name: "Handmade Calligraphy", price: "Depends on work", desc: "Beautiful handmade calligraphy for events and certificates." },
+                { id: 506, name: "Photo Restoration", price: "On request", desc: "Restore old, damaged, or faded photos." },
+                { id: 507, name: "Photo Enhancement", price: "On request", desc: "Enhance photo quality, colors, and details." },
+                { id: 508, name: "Background Fixing", price: "On request", desc: "Remove or replace photo backgrounds." },
+                { id: 509, name: "Photo Merging", price: "On request", desc: "Merge multiple photos into one composite image." }
+            ]
+        },
+        {
+            id: 6, name: "📄 Office Works", icon: "fa-file-alt",
+            services: [
+                { id: 601, name: "MS Word Services", price: "On request", desc: "Document typing, formatting, and editing." },
+                { id: 602, name: "MS PowerPoint", price: "On request", desc: "Professional presentation design and slideshows." },
+                { id: 603, name: "MS Excel", price: "On request", desc: "Data entry, sheets, formulas, and calculations." }
+            ]
+        },
+        {
+            id: 7, name: "🪑 Furniture & Custom", icon: "fa-chair",
+            services: [
+                { id: 701, name: "Laptop/Computer Table", price: "On request", desc: "Stylish laptop and computer tables." },
+                { id: 702, name: "Premium Woodworking", price: "Depends on design", desc: "Custom woodworking for home appliances and furniture." }
+            ]
+        },
+        {
+            id: 8, name: "🚗 Motors & Property", icon: "fa-car",
+            services: [
+                { id: 801, name: "Used Cars", price: "Call for availability", desc: "Sale and purchase of used cars." },
+                { id: 802, name: "Used Bikes", price: "Call for availability", desc: "Sale and purchase of used bikes." },
+                { id: 803, name: "Property Sale/Purchase", price: "Call for details", desc: "Property sale and purchase services." }
+            ]
+        }
+    ];
+
+    let nextCategoryId = 9;
+    let nextServiceId = 900;
+    let currentCategory = null;
+    let currentService = null;
+    let isAdmin = false;
+    let editingServiceId = null;
+
+    function loadData() {
+        const stored = localStorage.getItem('aat_complete_data');
+        if (stored) {
+            categories = JSON.parse(stored);
+            updateNextIds();
+        } else {
+            saveData();
+        }
+    }
+
+    function updateNextIds() {
+        nextCategoryId = Math.max(...categories.map(c => c.id), 0) + 1;
+        const allServices = categories.flatMap(c => c.services);
+        nextServiceId = Math.max(...allServices.map(s => s.id), 0) + 1;
+    }
+
+    function saveData() {
+        localStorage.setItem('aat_complete_data', JSON.stringify(categories));
+    }
+
+    function showCategories() {
+        document.getElementById('categoriesSection').style.display = 'block';
+        document.getElementById('servicesSection').style.display = 'none';
+        renderCategories();
+    }
+
+    function renderCategories() {
+        const grid = document.getElementById('categoriesGrid');
+        grid.innerHTML = '';
+        
+        categories.forEach(cat => {
+            const card = document.createElement('div');
+            card.className = 'category-card';
+            card.onclick = () => showServicesForCategory(cat.id);
+            
+            let adminHtml = '';
+            if (isAdmin) {
+                adminHtml = `
+                    <div class="admin-controls" style="margin-top: 15px;">
+                        <button class="edit-price-btn" onclick="event.stopPropagation(); editCategory(${cat.id})">Edit</button>
+                        <button class="delete-service-btn" onclick="event.stopPropagation(); deleteCategory(${cat.id})">Delete</button>
+                    </div>
+                `;
+            }
+            
+            card.innerHTML = `
+                <div class="category-icon"><i class="fas ${cat.icon}"></i></div>
+                <h3>${cat.name}</h3>
+                <div class="category-count">${cat.services.length} services</div>
+                ${adminHtml}
+            `;
+            grid.appendChild(card);
+        });
+        
+        if (isAdmin) {
+            const addCard = document.createElement('div');
+            addCard.className = 'category-card';
+            addCard.style.background = '#f0f8ff';
+            addCard.onclick = () => showAddCategoryModal();
+            addCard.innerHTML = `
+                <div class="category-icon"><i class="fas fa-plus-circle" style="color:#2ed573;"></i></div>
+                <h3>Add New Category</h3>
+                <div class="category-count">Click to add</div>
+            `;
+            grid.appendChild(addCard);
+        }
+    }
+
+    function showServicesForCategory(categoryId) {
+        currentCategory = categories.find(c => c.id === categoryId);
+        if (!currentCategory) return;
+        
+        document.getElementById('categoryTitle').innerHTML = `<i class="fas ${currentCategory.icon}"></i> ${currentCategory.name}`;
+        
+        const grid = document.getElementById('servicesGrid');
+        grid.innerHTML = '';
+        
+        currentCategory.services.forEach(service => {
+            const card = document.createElement('div');
+            card.className = 'service-card';
+            
+            let adminHtml = '';
+            if (isAdmin) {
+                adminHtml = `
+                    <div class="admin-controls">
+                        <button class="edit-price-btn" onclick="event.stopPropagation(); openEditPriceModal(${service.id})"><i class="fas fa-edit"></i> Edit Price</button>
+                        <button class="delete-service-btn" onclick="event.stopPropagation(); deleteService(${service.id})"><i class="fas fa-trash"></i> Delete</button>
+                    </div>
+                `;
+            }
+            
+            card.innerHTML = `
+                <div class="service-info">
+                    <div class="service-name">${service.name}</div>
+                    <div class="service-price">${service.price}</div>
+                    <div class="service-desc">${service.desc.substring(0, 80)}${service.desc.length > 80 ? '...' : ''}</div>
+                    <button class="view-price-btn" onclick="showPriceDetails(${service.id})"><i class="fas fa-eye"></i> View Details</button>
+                    ${adminHtml}
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+        
+        if (isAdmin) {
+            const addCard = document.createElement('div');
+            addCard.className = 'service-card';
+            addCard.style.background = '#f0f8ff';
+            addCard.onclick = () => showAddServiceModal();
+            addCard.innerHTML = `
+                <div class="service-info" style="text-align: center;">
+                    <div class="service-name"><i class="fas fa-plus-circle" style="color:#2ed573;"></i> Add New Service</div>
+                    <div class="service-desc">Click to add a new service to ${currentCategory.name}</div>
+                </div>
+            `;
+            grid.appendChild(addCard);
+        }
+        
+        document.getElementById('categoriesSection').style.display = 'none';
+        document.getElementById('servicesSection').style.display = 'block';
+    }
+
+    function showPriceDetails(serviceId) {
+        const service = currentCategory.services.find(s => s.id === serviceId);
+        if (!service) return;
+        
+        currentService = service;
+        document.getElementById('priceServiceName').innerHTML = service.name;
+        document.getElementById('priceDisplay').innerHTML = service.price;
+        document.getElementById('priceDescription').innerHTML = service.desc;
+        document.getElementById('priceModal').style.display = 'flex';
+    }
+
+    function closePriceModal() {
+        document.getElementById('priceModal').style.display = 'none';
+    }
+
+    function openEditPriceModal(serviceId) {
+        const service = currentCategory.services.find(s => s.id === serviceId);
+        if (!service) return;
+        
+        editingServiceId = serviceId;
+        document.getElementById('editPriceTitle').innerHTML = `Edit Price: ${service.name}`;
+        document.getElementById('editPriceValue').value = service.price;
+        document.getElementById('editDescription').value = service.desc;
+        document.getElementById('editPriceModal').style.display = 'flex';
+    }
+
+    function savePriceEdit() {
+        const service = currentCategory.services.find(s => s.id === editingServiceId);
+        if (service) {
+            service.price = document.getElementById('editPriceValue').value;
+            service.desc = document.getElementById('editDescription').value;
+            saveData();
+            showServicesForCategory(currentCategory.id);
+            closeEditPriceModal();
+            alert('Price updated successfully!');
+        }
+    }
+
+    function closeEditPriceModal() {
+        document.getElementById('editPriceModal').style.display = 'none';
+        editingServiceId = null;
+    }
+
+    function showAddServiceModal() {
+        document.getElementById('addServiceTitle').innerHTML = `Add Service to ${currentCategory.name}`;
+        document.getElementById('newServiceName').value = '';
+        document.getElementById('newServicePrice').value = '';
+        document.getElementById('newServiceDesc').value = '';
+        document.getElementById('addServiceModal').style.display = 'flex';
+    }
+
+    function addNewService() {
+        const name = document.getElementById('newServiceName').value;
+        const price = document.getElementById('newServicePrice').value;
+        const desc = document.getElementById('newServiceDesc').value;
+        
+        if (!name) {
+            alert('Please enter service name');
+            return;
+        }
+        
+        currentCategory.services.push({
+            id: nextServiceId++,
+            name: name,
+            price: price || 'Price on request',
+            desc: desc || 'Professional service with quality assurance.'
+        });
+        
+        saveData();
+        closeAddServiceModal();
+        showServicesForCategory(currentCategory.id);
+        alert('Service added successfully!');
+    }
+
+    function deleteService(serviceId) {
+        if (confirm('Are you sure you want to delete this service?')) {
+            currentCategory.services = currentCategory.services.filter(s => s.id !== serviceId);
+            saveData();
+            showServicesForCategory(currentCategory.id);
+        }
+    }
+
+    function editCategory(categoryId) {
+        const category = categories.find(c => c.id === categoryId);
+        const newName = prompt('Enter new category name:', category.name);
+        if (newName && newName.trim()) {
+            category.name = newName;
+            saveData();
+            renderCategories();
+        }
+    }
+
+    function deleteCategory(categoryId) {
+        if (confirm('Are you sure you want to delete this category and all its services?')) {
+            categories = categories.filter(c => c.id !== categoryId);
+            saveData();
+            renderCategories();
+        }
+    }
+
+    function showAddCategoryModal() {
+        document.getElementById('addCategoryModal').style.display = 'flex';
+    }
+
+    function addNewCategory() {
+        const name = document.getElementById('newCategoryName').value;
+        const icon = document.getElementById('newCategoryIcon').value;
+        
+        if (!name) {
+            alert('Please enter category name');
+            return;
+        }
+        
+        categories.push({
+            id: nextCategoryId++,
+            name: name,
+            icon: icon.startsWith('fa-') ? icon : 'fa-' + icon,
+            services: []
+        });
+        
+        saveData();
+        closeAddCategoryModal();
+        renderCategories();
+        alert('Category added successfully!');
+    }
+
+    function closeAddCategoryModal() {
+        document.getElementById('addCategoryModal').style.display = 'none';
+    }
+
+    function closeAddServiceModal() {
+        document.getElementById('addServiceModal').style.display = 'none';
+    }
+
+    function showAddOptions() {
+        const option = confirm('Add new?\nOK = Add Category\nCancel = Add Service');
+        if (option) {
+            showAddCategoryModal();
+        } else if (option === false) {
+            if (currentCategory) {
+                showAddServiceModal();
+            } else {
+                alert('Please select a category first to add a service.');
+            }
+        }
+    }
+
+    // Admin Functions
+    function showLoginModal() {
+        document.getElementById('loginModal').style.display = 'flex';
+    }
+
+    function closeLoginModal() {
+        document.getElementById('loginModal').style.display = 'none';
+    }
+
+    function adminLogin() {
+        const username = document.getElementById('loginUsername').value;
+        const password = document.getElementById('loginPassword').value;
+        
+        if (username === 'AAT Elite Services' && password === 'Tahir-Abdullah-Aftab') {
+            isAdmin = true;
+            document.getElementById('adminBadge').style.display = 'block';
+            document.getElementById('addFab').style.display = 'flex';
+            closeLoginModal();
+            renderCategories();
+            alert('Admin mode activated! You can now edit/delete categories, add/edit/delete services, and change prices.');
+        } else {
+            alert('Invalid credentials! Access denied.');
+        }
+    }
+
+    function scrollToContact() {
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Initialize
+    loadData();
+    showCategories();
+
+    window.onclick = (event) => {
+        if (event.target.classList.contains('modal')) {
+            event.target.style.display = 'none';
+        }
+    }
+</script>
+</body>
+</html>
